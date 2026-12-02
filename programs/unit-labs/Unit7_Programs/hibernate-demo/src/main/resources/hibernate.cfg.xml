@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+  <session-factory>
+    <!-- 1. database connection (cosmos DB from Unit 5) -->
+    <property name="connection.url">jdbc:mysql://localhost:3306/cosmos</property>
+    <property name="connection.username">student</property>
+    <property name="connection.password">java123</property>
+
+    <!-- 2. create the table from the entity at start-up -->
+    <property name="hbm2ddl.auto">create</property>
+
+    <!-- 3. print every SQL statement Hibernate generates -->
+    <property name="show_sql">true</property>
+
+    <!-- 4. the entity classes -->
+    <mapping class="cosmos.orm.Student"/>
+  </session-factory>
+</hibernate-configuration>

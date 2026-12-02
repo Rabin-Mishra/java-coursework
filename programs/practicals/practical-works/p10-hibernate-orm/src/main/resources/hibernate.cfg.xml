@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+  <session-factory>
+    <!-- 1. database connection: the cosmos_lab database from Practical 6 -->
+    <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/cosmos_lab</property>
+    <property name="hibernate.connection.username">student</property>
+    <property name="hibernate.connection.password">java123</property>
+
+    <!-- 2. create the tables from the @Entity classes on every start (lab only!) -->
+    <property name="hibernate.hbm2ddl.auto">create</property>
+
+    <!-- 3. print the SQL Hibernate writes for us -->
+    <property name="hibernate.show_sql">true</property>
+
+    <!-- 4. the mapped classes -->
+    <mapping class="cosmos.orm.Department"/>
+    <mapping class="cosmos.orm.Student"/>
+  </session-factory>
+</hibernate-configuration>

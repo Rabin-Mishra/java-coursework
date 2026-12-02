@@ -1,0 +1,1 @@
+Copy mysql-connector-j-9.x.x.jar into this folder (needed for StudentServlet, Unit 6.7).

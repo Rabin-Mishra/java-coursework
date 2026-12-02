@@ -1,0 +1,35 @@
+### Open this file in VS Code with the "REST Client" extension and click "Send Request"
+### (start the app first: mvn spring-boot:run)
+
+### 1. list all students
+GET http://localhost:8081/api/students
+
+### 2. filter by program
+GET http://localhost:8081/api/students?program=BE IT
+
+### 3. one student
+GET http://localhost:8081/api/students/1
+
+### 4. result with grade (uses the injected GradeCalculator)
+GET http://localhost:8081/api/students/3/result
+
+### 5. add a student (201 Created)
+POST http://localhost:8081/api/students
+Content-Type: application/json
+
+{"name": "Dipesh", "email": "dipesh@cosmos.edu.np", "program": "BE Software", "marks": 85}
+
+### 6. invalid data (400 Bad Request with messages)
+POST http://localhost:8081/api/students
+Content-Type: application/json
+
+{"name": "", "email": "not-an-email", "program": "BE IT", "marks": 150}
+
+### 7. update marks
+PATCH http://localhost:8081/api/students/3/marks?value=65
+
+### 8. delete (204 No Content)
+DELETE http://localhost:8081/api/students/2
+
+### 9. not found (404)
+GET http://localhost:8081/api/students/99

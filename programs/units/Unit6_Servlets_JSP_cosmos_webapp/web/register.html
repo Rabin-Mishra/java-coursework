@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Student Registration</h1>
+<form action="register" method="post">
+  Name:  <input type="text" name="name" required><br>
+  Email: <input type="email" name="email"><br>
+  Program:
+  <select name="program">
+    <option>BE IT</option>
+    <option>BE Computer</option>
+    <option>BE Software</option>
+  </select><br>
+  Gender:
+  <input type="radio" name="gender" value="Male"> Male
+  <input type="radio" name="gender" value="Female"> Female<br>
+  Skills:
+  <input type="checkbox" name="skills" value="Java"> Java
+  <input type="checkbox" name="skills" value="SQL"> SQL
+  <input type="checkbox" name="skills" value="Web"> Web<br>
+  <input type="submit" value="Register">
+</form>
+</body>
+</html>

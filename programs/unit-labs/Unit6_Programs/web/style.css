@@ -1,0 +1,7 @@
+body  { font-family: Calibri, Arial, sans-serif; margin: 2em; }
+h1    { color: #1B2A4A; border-bottom: 3px solid #C0392B; }
+table { border-collapse: collapse; margin: 1em 0; }
+th    { background: #1B2A4A; color: white; }
+th, td { border: 1px solid #C9CED8; padding: 4px 10px; }
+input, select, button { margin: 4px; padding: 4px; }
+.err  { color: #C0392B; font-weight: bold; }
